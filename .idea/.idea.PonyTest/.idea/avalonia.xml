@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AvaloniaProject">
+    <option name="projectPerEditor">
+      <map>
+        <entry key="PonyTest/App.axaml" value="PonyTest/PonyTest.csproj" />
+        <entry key="PonyTest/MainWindow.axaml" value="PonyTest/PonyTest.csproj" />
+        <entry key="PonyTest/ViewLocator.axaml" value="PonyTest/PonyTest.csproj" />
+        <entry key="PonyTest/Views/MainWindow.axaml" value="PonyTest/PonyTest.csproj" />
+        <entry key="PonyTest/Views/ResultWindow.axaml" value="PonyTest/PonyTest.csproj" />
+        <entry key="PonyTest/Views/TestWindow.axaml" value="PonyTest/PonyTest.csproj" />
+      </map>
+    </option>
+  </component>
+</project>

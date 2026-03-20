@@ -1,0 +1,16 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:vm="clr-namespace:PonyTest.ViewModels"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="PonyTest.MainWindow"
+        x:DataType="vm:MainWindowViewModel"
+        Title="PonyTest">
+        
+        <Grid RowDefinitions="Auto *">
+                <TextBox Watermark="Введите имя" Text="{Binding UserName}"/>
+                <ComboBox Grid.Row="1" DisplayMemberBinding="{Binding Title}" ItemsSource="{Binding Tests}" SelectedItem="{Binding SelectedTest}"/>
+                <Button Grid.Row="2" VerticalAlignment="Bottom" Content="Начать тестирование" Command="{Binding OpenTestWindow}"/>
+        </Grid>
+</Window>
